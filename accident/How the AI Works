@@ -1,0 +1,35 @@
+Vehicle Detection
+
+YOLO analyzes each video frame:
+
+Input Frame
+     ↓
+YOLO
+     ↓
+┌────────┬────────┬─────────┐
+│  Car   │ Truck  │   Car   │
+└────────┴────────┴─────────┘
+Collision Analysis
+
+For detected vehicles, the program checks:
+
+Vehicle A
+    ↓
+Position + Bounding Box
+    ↓
+Distance
+    ↓
+Overlap / IoU
+    ↓
+Vehicle B
+Accident Alert
+
+If the collision conditions are satisfied:
+
+Collision detected
+       ↓
+Accident = TRUE
+       ↓
+🚨 Alert
+       ↓
+Save evidence

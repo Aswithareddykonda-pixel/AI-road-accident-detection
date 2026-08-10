@@ -1,0 +1,10 @@
+| Technology      | Purpose                   |
+| --------------- | ------------------------- |
+| Python          | Main programming language |
+| OpenCV          | Video processing          |
+| YOLO            | Vehicle/object detection  |
+| NumPy           | Numerical calculations    |
+| Ultralytics     | YOLO implementation       |
+| Matplotlib      | Result visualization      |
+| Computer Vision | Accident analysis         |
+| Deep Learning   | Vehicle detection         |

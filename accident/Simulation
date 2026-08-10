@@ -1,0 +1,45 @@
+Simulation steps
+
+Step 1
+
+Start the program:
+
+python main.py
+
+Step 2
+
+The system reads:
+
+traffic.mp4
+
+Step 3
+
+YOLO detects:
+
+Car
+Truck
+Bus
+Motorcycle
+
+Step 4
+
+The program calculates:
+
+Vehicle position
+Distance between vehicles
+Bounding-box overlap
+Intersection over Union (IoU)
+
+Step 5
+
+If two vehicles strongly overlap and are sufficiently close:
+
+Possible collision
+       ↓
+Accident Detection
+       ↓
+🚨 ALERT
+
+Step 6
+
+The accident frame is saved.

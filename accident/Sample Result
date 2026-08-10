@@ -1,0 +1,22 @@
+You can show this in your project report:
+
+========================================
+       ACCIDENT DETECTION RESULT
+========================================
+
+Input Video       : traffic.mp4
+Frames Processed  : 1250
+Vehicles Detected : 4
+
+Vehicle Types:
+Car               : 2
+Truck             : 1
+Motorcycle        : 1
+
+Accident Status   : DETECTED
+
+Alert Generated   : YES
+Evidence Saved    : accident_detected.jpg
+Output Video      : result.mp4
+
+========================================

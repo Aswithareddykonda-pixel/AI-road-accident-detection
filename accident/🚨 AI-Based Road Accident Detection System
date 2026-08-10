@@ -1,0 +1,29 @@
+1. Project Overview
+
+The AI-Based Road Accident Detection System uses computer vision and deep learning to monitor road traffic through CCTV/video footage.
+
+The system:
+
+Reads a road traffic video.
+Detects vehicles using YOLO.
+Tracks vehicles between frames.
+Calculates vehicle movement and overlap.
+Detects a possible accident.
+Displays an ACCIDENT DETECTED warning.
+Saves the processed video as evidence.
+Proposed workflow
+Road/CCTV Video
+       ↓
+Frame Extraction
+       ↓
+Vehicle Detection using YOLO
+       ↓
+Vehicle Tracking
+       ↓
+Motion & Collision Analysis
+       ↓
+Accident Detection
+       ↓
+🚨 Alert
+       ↓
+Save Accident Frame/Video

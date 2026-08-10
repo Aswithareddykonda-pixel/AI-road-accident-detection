@@ -1,0 +1,9 @@
+he current student version has some limitations:
+
+It uses simple collision rules.
+Vehicle overlap does not always mean an accident.
+Heavy traffic can cause false positives.
+Camera angle can affect detection.
+Night-time conditions may reduce detection quality.
+It does not determine injury severity.
+It does not automatically contact emergency services.

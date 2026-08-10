@@ -1,0 +1,45 @@
+First create:
+
+input
+
+folder.
+
+Put your traffic video inside it:
+
+input/traffic.mp4
+
+Then run:
+
+python main.py
+
+The first execution downloads/uses the YOLO model required by Ultralytics.
+
+You should see a window like:
+
+AI Road Accident Detection
+
+┌──────────────────────────────────────┐
+│                                      │
+│   🚗       🚗                        │
+│      🚌                              │
+│                                      │
+│   STATUS: ROAD CLEAR                 │
+│                                      │
+└──────────────────────────────────────┘
+
+If a collision-like situation is detected:
+
+┌──────────────────────────────────────┐
+│ !!! ACCIDENT DETECTED !!!            │
+│                                      │
+│       🚗 🔴 🚗                       │
+│                                      │
+└──────────────────────────────────────┘
+
+The system will also save:
+
+output/accident_detected.jpg
+
+and:
+
+output/result.mp4
